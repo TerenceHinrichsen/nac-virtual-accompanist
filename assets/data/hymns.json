@@ -1,0 +1,98 @@
+[
+  {
+    "number": 1,
+    "title": "Holy, Holy, Holy",
+    "titleAf": "Heilig, Heilig, Heilig",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 4
+  },
+  {
+    "number": 2,
+    "title": "Praise to the Lord, the Almighty",
+    "titleAf": "Loof die Here, die Almagtige",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 5
+  },
+  {
+    "number": 3,
+    "title": "Great Is Thy Faithfulness",
+    "titleAf": "Groot Is U Trou",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 3
+  },
+  {
+    "number": 4,
+    "title": "Amazing Grace",
+    "titleAf": "Genade Onbegryplik Groot",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 4
+  },
+  {
+    "number": 5,
+    "title": "How Great Thou Art",
+    "titleAf": "Hoe Groot Is U",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 4
+  },
+  {
+    "number": 6,
+    "title": "Abide with Me",
+    "titleAf": "Bly By My",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 5
+  },
+  {
+    "number": 7,
+    "title": "Rock of Ages",
+    "titleAf": "Rots van My Behoud",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 3
+  },
+  {
+    "number": 8,
+    "title": "What a Friend We Have in Jesus",
+    "titleAf": "Wat 'n Vriend Het Ons in Jesus",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 3
+  },
+  {
+    "number": 9,
+    "title": "Be Still, My Soul",
+    "titleAf": "Wees Stil, My Siel",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 3
+  },
+  {
+    "number": 10,
+    "title": "Blessed Assurance",
+    "titleAf": "Salige Sekerheid",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 3
+  },
+  {
+    "number": 11,
+    "title": "O Worship the King",
+    "titleAf": "Aanbid die Heer",
+    "hasIntro": true,
+    "hasPostlude": false,
+    "maxVerses": 4
+  },
+  {
+    "number": 12,
+    "title": "The Lord Is My Shepherd",
+    "titleAf": "Die Here Is My Herder",
+    "hasIntro": true,
+    "hasPostlude": true,
+    "maxVerses": 4
+  }
+]
